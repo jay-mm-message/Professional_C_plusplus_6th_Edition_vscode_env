@@ -1,5 +1,5 @@
 import std;
-import <version>; // Important to get access to the feature-test macros!
+import std; // Important to get access to the feature-test macros!
 
 using namespace std;
 
@@ -10,4 +10,6 @@ int main()
 #else
 	println("Bummer! std::vector is NOT constexpr!");
 #endif
+	cout << "test ch16 - 03_Feature test Macros" << endl;
+	return 0;
 }
