@@ -1,21 +1,23 @@
 {
-    "version": "2.0.0",
-    "tasks": [
-		{
-			"type": "shell",
-			"label": "C++23: Build Folder",
-			//"command": "clang++ -fdiagnostics-color=always -std=c++23 -g -Wall \"${fileDirname}\"/*.cpp -o \"${fileDirname}/${fileBasenameNoExtension}\"",
-			"command": "clang++ -fdiagnostics-color=always -std=c++23 -g -Wall \"${fileDirname}\"/*.cpp -o \"${fileDirname}/app\"",
-			"options": {
-				"cwd": "${fileDirname}"
-			},
-			"problemMatcher": [
-				"$gcc"
-			],
-			"group": {
-				"kind": "build",
-				"isDefault": true
-			}
-		}
-	]
+  "version": "2.0.0",
+  "tasks": [
+    {
+      "label": "Build Current C++ File",
+      "type": "shell",
+      "command": "python3",
+      "args": [
+        "${workspaceFolder}/.vscode/build_current.py",
+        "${relativeFile}"
+      ],
+      "group": {
+        "kind": "build",
+        "isDefault": true
+      },
+      "presentation": {
+        "reveal": "always",
+        "panel": "shared",
+        "clear": true
+      }
+    }
+  ]
 }

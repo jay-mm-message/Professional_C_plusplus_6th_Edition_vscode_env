@@ -1,19 +1,18 @@
 {
-    "version": "0.2.0",
-    "configurations": [
-        {
-            "name": "C++23: Debug Folder",
-            "type": "cppdbg",
-            "request": "launch",
-            //"program": "${fileDirname}/${fileBasenameNoExtension}",
-			"program": "${fileDirname}/app",
-            "args": [],
-            "stopAtEntry": false,
-            "cwd": "${fileDirname}",
-            "environment": [],
-            "externalConsole": false,
-            "MIMode": "lldb",
-            "preLaunchTask": "C++23: Build Folder"
-        }
-    ]
+  "version": "0.2.0",
+  "configurations": [
+    {
+      "name": "Run / Debug Current C++ File",
+      "type": "cppdbg",
+      "request": "launch",
+      "program": "${workspaceFolder}/build/current_active_app",
+      "args": [],
+      "stopAtEntry": false,
+      "cwd": "${fileDirname}",
+      "environment": [],
+      "externalConsole": false,
+      "MIMode": "lldb",
+      "preLaunchTask": "Build Current C++ File"
+    }
+  ]
 }
