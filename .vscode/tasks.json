@@ -4,7 +4,8 @@
 		{
 			"type": "shell",
 			"label": "C++23: Build Folder",
-			"command": "clang++ -fdiagnostics-color=always -std=c++23 -g -Wall \"${fileDirname}\"/*.cpp -o \"${fileDirname}/${fileBasenameNoExtension}\"",
+			//"command": "clang++ -fdiagnostics-color=always -std=c++23 -g -Wall \"${fileDirname}\"/*.cpp -o \"${fileDirname}/${fileBasenameNoExtension}\"",
+			"command": "clang++ -fdiagnostics-color=always -std=c++23 -g -Wall \"${fileDirname}\"/*.cpp -o \"${fileDirname}/app\"",
 			"options": {
 				"cwd": "${fileDirname}"
 			},
