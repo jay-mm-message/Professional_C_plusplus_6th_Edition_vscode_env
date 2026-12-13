@@ -6,5 +6,6 @@
     "--background-index",
     "--header-insertion=never"
   ],
-  "C_Cpp.intelliSenseEngine": "disabled"
+  "C_Cpp.intelliSenseEngine": "disabled",
+  "cSpell.enabled": false
 }
