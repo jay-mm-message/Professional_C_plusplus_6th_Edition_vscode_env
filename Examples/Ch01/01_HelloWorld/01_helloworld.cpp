@@ -4,15 +4,26 @@
 #include <print>
 import std;
 
+namespace mycode {
+	void println() {
+		std::cout << "println() called in the mycode namespace" << std::endl;
+	}
+}
+
 int main()
 {
 	std::println("Hello, World!");
 	std::println("There are {} ways I love you. {}", 219, "Sandy");
 	std::println();
 	std::println(std::cerr, "Error: {}", 6777);
+	mycode::println();
+
+#if 0
 	int value;
 	std::println("Enter value: ");
 	std::cin >> value;
 	std::println("You entered {}", value);
+#endif
+
 return 0;
 }
