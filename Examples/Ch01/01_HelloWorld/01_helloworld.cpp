@@ -23,6 +23,10 @@ int main()
 	std::println("Max unsigned short {}", std::numeric_limits<unsigned short>::max());
 	std::println("Min unsigned short {}", std::numeric_limits<unsigned short>::min());
 
+	float myFloat {};
+	int myInt {};
+	std::println("myFloat {}", myFloat);
+	std::println("myInt {}", myInt);
 	// int value;
 	// std::println("Enter value: ");
 	// std::cin >> value;
