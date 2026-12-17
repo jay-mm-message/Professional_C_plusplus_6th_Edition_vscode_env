@@ -2,6 +2,7 @@
 
 //import std;
 #include <print>
+#include <limits>
 import std;
 
 namespace mycode {
@@ -17,13 +18,15 @@ int main()
 	std::println();
 	std::println(std::cerr, "Error: {}", 6777);
 	mycode::println();
+	//std::println(123'456'789);
+	std::println("{} ", 3.141'592'653);
+	std::println("Max unsigned short {}", std::numeric_limits<unsigned short>::max());
+	std::println("Min unsigned short {}", std::numeric_limits<unsigned short>::min());
 
-#if 0
-	int value;
-	std::println("Enter value: ");
-	std::cin >> value;
-	std::println("You entered {}", value);
-#endif
+	// int value;
+	// std::println("Enter value: ");
+	// std::cin >> value;
+	// std::println("You entered {}", value);
 
 return 0;
 }
